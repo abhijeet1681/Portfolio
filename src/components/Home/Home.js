@@ -22,7 +22,7 @@ function Home() {
 
               <h1 className="heading-name">
                 I'M
-                <strong className="main-name"> SOUMYAJIT BEHERA</strong>
+                <strong className="main-name"> ABHIJEET JADHAV</strong>
               </h1>
 
               <div style={{ padding: 50, textAlign: "left" }}>
@@ -33,7 +33,7 @@ function Home() {
             <Col md={5} style={{ paddingBottom: 20 }}>
               <img
                 src={homeLogo}
-                alt="home pic"
+                alt="home illustration"
                 className="img-fluid"
                 style={{ maxHeight: "450px" }}
               />
@@ -41,6 +41,7 @@ function Home() {
           </Row>
         </Container>
       </Container>
+
       <Home2 />
     </section>
   );
